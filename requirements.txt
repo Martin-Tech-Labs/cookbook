@@ -2,3 +2,7 @@ torch
 transformers
 matplotlib
 jupyter
+pandas
+ollama
+openai
+mlx_vlm
